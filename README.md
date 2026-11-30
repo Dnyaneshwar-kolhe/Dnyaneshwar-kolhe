@@ -26,7 +26,7 @@ Building scalable web applications with modern JavaScript technologies.
 
 # 👨‍💻 About Me
 
-I'm a **MERN Stack Developer** currently working as an **Intern at Cravita Technologies India Pvt. Ltd.**
+I'm a **MERN Stack Developer** currently working as an **Intern at Code Metric.**
 
 I enjoy transforming ideas into scalable web applications by combining clean UI with efficient backend architecture.
 
